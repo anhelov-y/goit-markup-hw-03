@@ -115,6 +115,7 @@ img {
     letter-spacing: 0.03em;
     text-transform: uppercase;
     color: var(--primary-brand);
+    margin-right: 76px;
 }
 
 .logo-studio-header {
@@ -137,6 +138,8 @@ img {
 }
 
 .hero-btn {
+    display: block;
+    margin: 0 auto;
     background-color: var(--primary-brand);
     color: var(--white);
     font-family: inherit;
@@ -146,6 +149,7 @@ img {
     border-radius: 4px;
     min-width: 169px;
     height: 56px;
+    transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 /* Features */
